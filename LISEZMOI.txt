@@ -1,0 +1,22 @@
+VISION - mod Fabric client pour Minecraft 1.21.11 (Fabric Loader 0.18.4+)
+
+COMPILER (Windows)
+1. Installer le JDK 21 : https://adoptium.net (cocher "Set JAVA_HOME").
+2. Extraire tout le zip dans un dossier.
+3. Double-cliquer sur compiler.bat (la premiere fois : internet et quelques minutes).
+4. Le mod est build/libs/vision-1.0.0.jar
+
+INSTALLER
+Mettre dans .minecraft/mods :
+ - vision-1.0.0.jar
+ - Fabric API pour 1.21.11 (https://modrinth.com/mod/fabric-api)
+
+TOUCHES (modifiables dans Options > Commandes)
+ H : joueurs
+ J : minerais
+ K : filtre des minerais
+
+LIMITES
+ - Seuls les joueurs que le serveur envoie au client sont visibles (proches).
+ - Minerais : rayon de 3 chunks, 800 blocs les plus proches.
+ - A utiliser en solo ou sur ton serveur : interdit sur presque tous les serveurs (ban).

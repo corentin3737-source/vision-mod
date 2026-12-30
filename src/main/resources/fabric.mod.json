@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "vision",
+  "version": "1.0.0",
+  "name": "Vision",
+  "description": "Affiche les joueurs et les minerais a travers les murs (solo / serveur prive).",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["fr.perso.vision.VisionMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
